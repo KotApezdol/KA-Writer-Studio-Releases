@@ -1,17 +1,17 @@
 {
   "data": {
-    "version": "2.0.16",
-    "sha256": "2c9e175fa697d7931f3064651d943db13696f1c6502ee15c2f427931ecc731a8",
-    "size": 116122427,
-    "notes": "# KA Writer Studio 2.0.16\n\n- Случайный щелчок за пределами окна больше не закрывает его. При создании книги, рассказа, главы или карточки введённые данные остаются на месте.",
+    "version": "2.0.17",
+    "sha256": "9432399469bb4fbc765e8597469da60a68a13719c6f2ae14ab9b6bd3e536fa65",
+    "size": 116129027,
+    "notes": "# KA Writer Studio 2.0.17\n\n- В «Импорте сюжетов» можно читать источники слева, редактировать посценный план в центре и обсуждать его с помощником справа.\n- Перетаскивайте главы и сцены, меняйте замыслы и участников. Правки черновика можно отменять и повторять.\n- Помощник предлагает варианты перестановок и описаний. Вы выбираете, что принять в черновик и что перенести в книгу.",
     "patch": {
       "format": 1,
-      "from": "2.0.15",
-      "baseSize": 116122371,
-      "baseSha256": "38569d1bb29d13c6afaf41dedb097142c033455823675ed4c23bb648227fc151",
-      "size": 2647428,
-      "sha256": "94ebac20374534232df61623c307efdbfb3b5b9807b2dc2f5f96145dba834655"
+      "from": "2.0.16",
+      "baseSize": 116122427,
+      "baseSha256": "2c9e175fa697d7931f3064651d943db13696f1c6502ee15c2f427931ecc731a8",
+      "size": 2714340,
+      "sha256": "a31ef4910fb75224ab0e1e1ae62896b4d2436e5f8ab92c37b5b0aafbb570cdea"
     }
   },
-  "signature": "g3t2Z7dYahpWkAgqUjzEQMw4PDB3LTUsW6gXYgmqgu9RgBgaIXhAtZcTagxs05/UciWNuhm2E23Fe9DfUnMjDQ=="
+  "signature": "juPKoVBIHO3H9J94UZfXySjjekRF/Rle8BCmQRuCdCvmg9j7racl0nrzo6IWTqMtXmFStyrFSMMEdsuANVfTCw=="
 }
